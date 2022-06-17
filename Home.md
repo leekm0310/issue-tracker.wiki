@@ -1,1 +1,1 @@
-Welcome to the issue-tracker wiki!
+안녕하세요. 깃허브 이슈 트래커를 모바일 단으로 옮겨보는 프로젝트를 진행하고 있습니다.
